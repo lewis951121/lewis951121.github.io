@@ -500,3 +500,9 @@ dd {
   background-color: #1585cf;
   opacity: .8;
 }
+
+@media screen and (max-width: 1400px) {
+  body {
+    zoom: 0.8;
+  }
+}
